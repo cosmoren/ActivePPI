@@ -1,0 +1,16 @@
+/runs/
+/baselines/*.tar.gz
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+
+/.venv/
+/.env
+/.env.*
+/.aws/
+/.agents/
+/.codex/
+.DS_Store

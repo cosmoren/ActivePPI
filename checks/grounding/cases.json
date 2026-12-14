@@ -1,0 +1,8 @@
+[
+  {"image":"blue.png","target":"the drinking cup","status":"visible","bbox_xywh":[454,128,109,126]},
+  {"image":"gray.png","target":"the drinking cup","status":"visible","bbox_xywh":[454,128,109,126]},
+  {"image":"clutter.png","target":"the leftmost drinking cup","status":"visible","bbox_xywh":[142,152,65,78]},
+  {"image":"clutter.png","target":"the white marker pen with a blue cap","status":"visible","bbox_xywh":[308,135,92,20]},
+  {"image":"clutter.png","target":"a drinking cup","status":"ambiguous"},
+  {"image":"clutter.png","target":"a pair of scissors","status":"absent"}
+]

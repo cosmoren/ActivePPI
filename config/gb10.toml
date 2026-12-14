@@ -1,0 +1,6 @@
+[gb10]
+host = "gb10-66"
+port = 11435
+model = "Qwen/Qwen4-35B-A3B-FP8"
+revision = "96ea0a8503cae69ab63ba4710bce595e50d2998e"
+weight_source = "modelscope"

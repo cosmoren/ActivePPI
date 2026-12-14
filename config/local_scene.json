@@ -1,0 +1,7 @@
+{
+  "frame": "UR base",
+  "units": "m",
+  "objects": [
+    {"name": "cup", "asset": "cup", "position": [0.12, 0.54, -0.132], "orientation_wxyz": [1, 0, 0, 0]}
+  ]
+}

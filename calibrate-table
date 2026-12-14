@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -eu
+project_dir=$(cd -- "$(dirname -- "$0")" && pwd)
+export PYTHONPATH="$project_dir${PYTHONPATH:+:$PYTHONPATH}"
+exec "${ACTIVEPPI_SIM_PYTHON:-$HOME/micromamba/envs/simulation/bin/python}" -u -m activeppi.table.pipeline "$@"
